@@ -96,6 +96,15 @@ No environment variables, API routes, database, or server process are required. 
 
 ## Credits and project note
 
+### Maintainer
+
+<p>
+  <a href="https://github.com/Samarssj">
+    <img src="https://github.com/Samarssj.png?size=96" width="48" height="48" alt="Samarssj" style="border-radius: 50%; vertical-align: middle;" />
+  </a>
+  <strong>&nbsp;Samarssj</strong> — Creator and maintainer
+</p>
+
 This is an unofficial fan-made transformation simulator. The visual experience uses custom generated key-art assets and original interface/effect code; it is not affiliated with, endorsed by, or an official product of Toei Animation, Shueisha, or the Dragon Ball rights holders.
 
 ---
