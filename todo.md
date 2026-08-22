@@ -1,0 +1,75 @@
+# Character Art Revision
+
+- [x] Replace the geometric SVG fighter with a high-fidelity, dynamic anime-style martial artist visual.
+- [x] Ensure the replacement supports distinct transformation hair and aura states without weakening the current HUD.
+- [x] Rebalance desktop and mobile staging around the new character artwork.
+- [x] Verify the final composition visually and capture a revised checkpoint.
+
+# Hair Transformation Correction
+
+- [x] Add unmistakable golden hair treatments to Super Saiyan and Super Saiyan 2.
+- [x] Add an unmistakable cyan-blue hair treatment to Super Saiyan Blue.
+- [x] Verify the three corrected states in the staged UI and save the revision.
+
+# Dedicated Form-Art Correction
+
+- [x] Generate clean SSJ1, SSJ2, and Super Saiyan Blue character renders that match the accepted SSJ3, God, and Kaioken art treatment.
+- [x] Replace the CSS hair overlays with the dedicated form renders.
+- [x] Verify all affected forms and save the corrected sequence.
+
+# Ultra Instinct and Aura Enhancement
+
+- [x] Research Ultra Instinct’s defining visual traits and translate them into the simulator’s art direction.
+- [x] Add Ultra Instinct as the eighth transformation state with its own character art, power reading, and effects.
+- [x] Expand every aura into a larger, smoother flame field with stronger ambient illumination.
+- [x] Verify the expanded cycle, desktop and mobile staging, and production build.
+
+# Aura Intensity Pass
+
+- [x] Raise flame-layer brightness, reach, and contrast across all transformed forms.
+- [x] Increase energy particle density and improve outer-field illumination.
+- [x] Verify the intensified presentation and save the revision.
+
+# GitHub and Vercel Delivery
+
+- [x] Inspect the destination GitHub repository and ensure the current source can be synchronized safely.
+- [x] Replace managed asset references with repository-safe static files and add Vercel configuration.
+- [x] Write an icon-based README with local development and Vercel deployment instructions.
+- [x] Validate the static build and push the complete project to GitHub.
+
+# Deployed Artwork Matte Removal
+
+- [x] Remove the translucent rectangular background baked into the affected character assets.
+- [x] Replace the cleaned assets in the Vercel-ready repository.
+- [x] Validate God and Kaioken compositing, then push the correction.
+
+# Contributor Attribution
+
+- [x] Inspect the current commit author metadata and the authenticated GitHub account identity.
+- [x] Add clear author attribution to the repository documentation.
+- [x] Push an account-attributed commit so GitHub can identify the contribution.
+
+# GitHub Contributor-Panel Diagnosis
+
+- [x] Inspect GitHub’s contributor response and each commit’s author association.
+- [x] Correct any author or repository metadata that blocks contributor recognition.
+- [x] Verify the GitHub sidebar contributor result.
+
+# Contributor Identity Rewrite
+
+- [x] Rewrite the repository’s three commits using the user-approved verified primary email.
+- [x] Force-push the corrected history and confirm GitHub associates the commits with Samarssj.
+
+# Transform Animation Performance
+
+- [x] Identify expensive transformation visual layers and transition waits.
+- [x] Reduce visual workload and shorten the transform state change without losing impact.
+- [x] Verify smooth interaction on desktop and mobile, then push the optimized build.
+
+## Visual Intensity Constraint
+
+The performance pass must preserve the full aura scale, transformation flash, and form-specific impact rather than reducing the experience to a minimal animation.
+
+## Visual Verification Note
+
+The inspected Kaioken source art has a green exterior rather than a red panel. The remaining red rectangle therefore originates from the live CSS aura stack, not the fighter asset. The unstable computer-vision isolation output will not be used.
