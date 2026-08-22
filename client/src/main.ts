@@ -42,6 +42,7 @@ document.body.append(template.content.cloneNode(true));
 class ParticleField {
   private readonly ambientLayer: HTMLDivElement;
   private readonly burstLayer: HTMLDivElement;
+  private readonly compactMode = window.matchMedia('(max-width: 760px), (max-height: 700px)').matches;
 
   constructor(ambientLayer: HTMLDivElement, burstLayer: HTMLDivElement) {
     this.ambientLayer = ambientLayer;
@@ -52,7 +53,8 @@ class ParticleField {
   private seedAmbientParticles(): void {
     const fragment = document.createDocumentFragment();
 
-    for (let index = 0; index < 126; index += 1) {
+    const count = this.compactMode ? 66 : 92;
+    for (let index = 0; index < count; index += 1) {
       const particle = document.createElement('span');
       const size = Math.random() * 2.2 + 0.6;
       particle.className = 'ambient-particle';
@@ -74,7 +76,8 @@ class ParticleField {
   burst(form: GokuForm): void {
     this.burstLayer.replaceChildren();
     const fragment = document.createDocumentFragment();
-    const count = form.id === 'ultra' ? 68 : form.id === 'kaioken' ? 64 : form.id === 'ssj3' ? 52 : 44;
+    const maxCount = form.id === 'ultra' ? 54 : form.id === 'kaioken' ? 50 : form.id === 'ssj3' ? 44 : 36;
+    const count = this.compactMode ? Math.ceil(maxCount * 0.72) : maxCount;
 
     for (let index = 0; index < count; index += 1) {
       const particle = document.createElement('span');
@@ -108,6 +111,7 @@ class TransformationGame {
   private currentIndex = 0;
   private isTransforming = false;
   private powerAnimation?: number;
+  private readonly compactMode = window.matchMedia('(max-width: 760px), (max-height: 700px)').matches;
 
   constructor() {
     this.game = this.mustQuery<HTMLDivElement>('#game');
@@ -154,12 +158,12 @@ class TransformationGame {
 
     // Audio placeholder: create an HTMLAudioElement here once a licensed transformation SFX file is supplied.
     // Example: new Audio('/assets/transform.mp3').play();
-    await this.wait(210);
+    await this.wait(115);
 
     this.currentIndex = (this.currentIndex + 1) % forms.length;
     const nextForm = forms[this.currentIndex];
     this.renderForm(nextForm, true);
-    await this.wait(580);
+    await this.wait(280);
 
     this.button.classList.remove('is-charging');
     this.button.querySelector('.button-main')!.textContent = 'INITIATE NEXT FORM';
@@ -173,7 +177,7 @@ class TransformationGame {
     if (shouldFlash) {
       this.game.classList.add('is-flashing');
       if (form.id === 'ssj2' || form.id === 'ssj3' || form.id === 'kaioken') this.game.classList.add('is-impact');
-      window.setTimeout(() => this.game.classList.remove('is-flashing', 'is-impact'), 790);
+      window.setTimeout(() => this.game.classList.remove('is-flashing', 'is-impact'), 430);
     }
 
     this.formName.textContent = form.name;
@@ -195,7 +199,8 @@ class TransformationGame {
     const fragment = document.createDocumentFragment();
 
     const addEffect = (className: string, count: number): void => {
-      for (let index = 0; index < count; index += 1) {
+      const density = this.compactMode ? 0.58 : 0.82;
+      for (let index = 0; index < Math.max(5, Math.round(count * density)); index += 1) {
         const item = document.createElement('span');
         item.className = className;
         item.style.setProperty('--x', `${Math.random() * 100}%`);
@@ -221,7 +226,7 @@ class TransformationGame {
 
   private animatePower(target: number): void {
     if (this.powerAnimation) cancelAnimationFrame(this.powerAnimation);
-    const duration = 820;
+    const duration = this.compactMode ? 440 : 540;
     const startTime = performance.now();
     this.power.textContent = '0';
 
