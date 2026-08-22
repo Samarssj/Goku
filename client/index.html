@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
+    <meta name="theme-color" content="#03050d" />
+    <meta name="description" content="A cinematic, single-page Goku transformation simulator." />
+    <link rel="icon" type="image/png" href="/assets/energy-mark.png" />
+    <title>Goku Transformation Simulator</title>
+  </head>
+  <body>
+    <template id="game-template">
+      <main id="game" class="game form-base" aria-live="polite">
+        <div class="cosmic-bg" aria-hidden="true"></div>
+        <div class="colour-wash" aria-hidden="true"></div>
+        <div class="energy-grid" aria-hidden="true"></div>
+        <div id="ambient-particles" class="particles" aria-hidden="true"></div>
+        <div id="burst-particles" class="particles" aria-hidden="true"></div>
+        <div class="noise" aria-hidden="true"></div>
+        <div class="vignette" aria-hidden="true"></div>
+        <div class="flash" aria-hidden="true"></div>
+
+        <header class="topbar">
+          <div class="brand">
+            <img class="brand-mark" src="/assets/energy-mark.png" alt="" />
+            <div>
+              <div class="brand-eyebrow">Celestial field terminal</div>
+              <div class="brand-name">Z-FORM // SIMULATOR</div>
+            </div>
+          </div>
+          <div class="top-status"><span class="status-dot"></span>Signal locked / 08 states</div>
+        </header>
+
+        <aside class="form-rail" aria-label="Transformation sequence">
+          <div class="rail-heading hud-label">Form sequence</div>
+          <ol class="forms">
+            <li class="form-item active"><span class="form-index">01</span><span class="form-caption">Base Goku</span></li>
+            <li class="form-item"><span class="form-index">02</span><span class="form-caption">Super Saiyan</span></li>
+            <li class="form-item"><span class="form-index">03</span><span class="form-caption">Super Saiyan 2</span></li>
+            <li class="form-item"><span class="form-index">04</span><span class="form-caption">Super Saiyan 3</span></li>
+            <li class="form-item"><span class="form-index">05</span><span class="form-caption">Saiyan God</span></li>
+            <li class="form-item"><span class="form-index">06</span><span class="form-caption">Saiyan Blue</span></li>
+            <li class="form-item"><span class="form-index">07</span><span class="form-caption">Blue Kaioken</span></li>
+            <li class="form-item"><span class="form-index">08</span><span class="form-caption">Ultra Instinct</span></li>
+          </ol>
+        </aside>
+
+        <section class="current-readout" aria-label="Current transformation">
+          <div class="phase">Current energy phase</div>
+          <h1 id="form-name" class="form-name">Base Goku</h1>
+          <p id="form-detail" class="form-detail">Calm core / disciplined breath</p>
+        </section>
+
+        <section class="power-console" aria-label="Power level instrument">
+          <div class="power-label">Power level</div>
+          <div class="power-value"><span id="power-value">9,000</span></div>
+          <div class="power-unit">Kinetic field reading</div>
+          <div class="meter" aria-hidden="true">
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+          </div>
+          <div class="power-meta"><span>SCN 01.22</span><span>MAX 1B</span></div>
+        </section>
+
+        <section class="stage" aria-label="Goku on a celestial battlefield">
+          <div class="stage-ellipse" aria-hidden="true"></div>
+          <div class="character-platform">
+            <div class="aura-system" aria-hidden="true">
+              <div class="aura-core"></div>
+              <div class="aura-shell"></div>
+              <div class="aura-flame flame-left"></div>
+              <div class="aura-flame flame-centre"></div>
+              <div class="aura-flame flame-right"></div>
+              <div class="aura-rings"></div>
+              <img class="aura-texture gold" alt="" />
+              <img class="aura-texture red" alt="" />
+              <img class="aura-texture dual" alt="" />
+            </div>
+
+            <div class="fighter" aria-hidden="true">
+              <img id="fighter-art" class="fighter-art" src="/assets/goku-base-keyart.png" alt="" />
+              <svg class="fighter-svg" viewBox="0 0 270 470" role="img" aria-label="Stylized Goku figure">
+                <path class="hair-long" d="M108 78 C77 133 80 241 103 349 C112 298 120 206 126 145 C128 283 145 363 165 415 C166 298 158 163 146 90 Z" />
+                <path class="energy-rim" d="M69 170 L85 96 L55 62 L97 73 L84 25 L119 55 L128 5 L143 52 L176 15 L164 63 L211 42 L183 83 L219 87 L181 121 L180 185 L165 207 L98 203 Z" />
+                <path class="hair" d="M78 117 L58 76 L91 82 L76 41 L111 64 L112 18 L135 53 L158 11 L157 59 L196 32 L177 77 L214 70 L184 105 L183 130 L88 136 Z" />
+                <path class="hair-highlight" d="M97 81 L111 42 L121 81 L141 49 L137 91 L164 67 L147 105 L104 107 Z" />
+                <path class="skin" d="M99 96 Q135 76 171 103 L164 157 Q151 180 135 187 Q116 180 101 159 Z" />
+                <path class="skin-shadow" d="M154 104 Q165 128 157 154 Q149 169 137 180 Q159 171 165 156 L170 105 Z" />
+                <path class="line" d="M107 126 L124 121 M147 121 L161 126 M120 149 Q135 154 149 148" />
+                <path class="eye" d="M112 128 L123 126 L118 136 Z M148 126 L159 129 L153 136 Z" />
+                <path class="eye-glow" d="M115 129 L121 128 L118 134 Z M151 128 L157 130 L153 134 Z" />
+                <path class="battle-line" d="M107 140 L120 137 M151 142 L161 150 M121 163 L132 166" />
+                <path class="skin" d="M120 177 L149 177 L154 207 L115 207 Z" />
+                <path class="blue" d="M93 202 Q132 181 176 204 L172 274 L97 275 Z" />
+                <path class="gi" d="M70 214 Q89 190 116 198 L135 228 L155 198 Q185 191 204 217 L188 327 L80 327 Z" />
+                <path class="gi-light" d="M86 216 Q103 201 115 214 L133 237 L108 303 L87 289 Z" />
+                <path class="skin" d="M75 218 Q54 245 45 283 L59 290 Q78 264 101 233 Z" />
+                <path class="skin-shadow" d="M60 250 L48 283 L59 290 L78 266 Z" />
+                <path class="blue" d="M43 280 L62 284 L65 306 L42 304 Z" />
+                <path class="skin" d="M198 218 Q215 244 226 281 L211 291 Q193 262 171 233 Z" />
+                <path class="skin-shadow" d="M211 247 L223 282 L211 291 L193 266 Z" />
+                <path class="blue" d="M209 281 L228 277 L231 302 L209 306 Z" />
+                <path class="blue" d="M78 296 Q136 314 194 296 L193 315 Q136 332 78 313 Z" />
+                <path class="blue" d="M86 321 Q108 311 132 320 L127 421 L82 421 Z M137 320 Q161 312 184 322 L191 421 L144 421 Z" />
+                <path class="blue-light" d="M98 335 L114 331 L108 410 L94 410 Z M157 331 L173 337 L181 410 L166 410 Z" />
+                <path class="blue" d="M78 411 L128 411 L130 438 L73 438 Z M140 411 L193 411 L197 438 L137 438 Z" />
+                <path class="skin" d="M50 301 Q40 307 42 317 Q52 324 64 312 L61 301 Z M211 302 Q222 308 225 318 Q216 324 205 313 L208 301 Z" />
+                <path class="line" d="M109 244 L135 264 L162 244 M118 334 L113 395 M151 334 L160 395" />
+              </svg>
+              <div id="character-effects" class="effects"></div>
+            </div>
+          </div>
+          <div class="stage-scan" aria-hidden="true"><span class="scan-line"></span><span class="micro-copy">Atmosphere pressure // stable</span><span class="scan-line"></span></div>
+        </section>
+
+        <section class="command-zone" aria-label="Transformation controls">
+          <p id="power-profile" class="command-hint">Black hair · no aura</p>
+          <button id="transform-button" class="transform-button" type="button" aria-label="Transform to the next form">
+            <span class="button-main">INITIATE NEXT FORM</span>
+            <span class="button-subline">Engage field command</span>
+          </button>
+          <div class="command-hint">Press <span class="keyboard">Space</span> or engage command</div>
+        </section>
+      </main>
+    </template>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
