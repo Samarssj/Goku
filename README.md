@@ -1,4 +1,5 @@
 # Goku Transformation Simulator
+<img width="1440" height="795" alt="Screenshot 2026-08-23 at 02 58 16" src="https://github.com/user-attachments/assets/c89f857a-9fbb-4641-85a8-4483b8678c3c" />
 
 <p align="center">
   <img src="./client/public/assets/energy-mark.png" width="104" alt="Energy simulator emblem" />
