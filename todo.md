@@ -73,3 +73,8 @@ The performance pass must preserve the full aura scale, transformation flash, an
 ## Visual Verification Note
 
 The inspected Kaioken source art has a green exterior rather than a red panel. The remaining red rectangle therefore originates from the live CSS aura stack, not the fighter asset. The unstable computer-vision isolation output will not be used.
+
+# Aura Presentation Rollback
+
+- [x] Restore the last accepted cinematic aura styling while retaining the faster transformation timings.
+- [x] Verify the restored desktop and mobile forms, then synchronize the rollback to GitHub.
