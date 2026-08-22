@@ -78,3 +78,9 @@ The inspected Kaioken source art has a green exterior rather than a red panel. T
 
 - [x] Restore the last accepted cinematic aura styling while retaining the faster transformation timings.
 - [x] Verify the restored desktop and mobile forms, then synchronize the rollback to GitHub.
+
+# Form-Art Canvas Correction
+
+- [x] Inspect the shared character rendering path causing a rectangular canvas across every transformation.
+- [x] Restore transparent character compositing across all eight forms without reducing the cinematic aura or interaction timing.
+- [x] Verify every form at desktop and mobile sizes, then synchronize the correction to GitHub.
