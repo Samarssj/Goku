@@ -164,3 +164,68 @@ The inspected Kaioken source art has a green exterior rather than a red panel. T
 # Expansive Aura Release
 
 - [x] Synchronize, build, commit, and push the verified expansive Goku aura and Blue Kaioken restoration.
+
+# Character Brightness, God Motion, and Blue Reference Correction
+
+- [x] Keep both fighters fully lit during the character handoff without reintroducing duplicate frames.
+- [x] Align the Super Saiyan God flame movement with Goku’s idle body motion.
+- [x] Restore the reference-style Super Saiyan Blue Goku presentation using transparent compositing and verify no box boundary.
+- [x] Verify all three local corrections at desktop and mobile sizes before synchronization.
+
+# Direct Blue Restoration and Aura Motion Repair
+
+- [x] Identify and restore the requested prior Super Saiyan Blue Goku presentation without the source box.
+- [x] Move the God and Blue aura systems into the same motion path as their fighter, eliminating independent drift.
+- [x] Precisely centre both God and Blue fighter bodies inside their respective aura cores at desktop and mobile sizes.
+- [x] Verify the restored Blue art and synchronized motion locally before any synchronization.
+
+# Historical Blue Kaioken and Aura Restoration
+
+- [x] Restore Super Saiyan Blue to its prior state unchanged.
+- [x] Restore the prior red-cyan Blue Kaioken fighter presentation from the reference, removing only its box boundary.
+- [x] Reuse the earlier historical aura implementation from project history instead of recreating it.
+- [x] Verify the unchanged Blue and restored Kaioken treatment locally before synchronization.
+
+# Exact Blue and Kaioken Reference Correction
+
+- [x] Recover the prior Super Saiyan Blue foreground scale and position that was visible in the requested reference.
+- [x] Identify and restore the exact earlier Blue Kaioken fighter presentation from project history, without a rectangular boundary.
+- [x] Verify only these two corrected forms locally at desktop and mobile sizes before synchronization.
+
+# Exact Historical Blue Kaioken Rollback
+
+- [x] Locate the pre-regression Blue Kaioken reference state from project history, including its anime-art aura treatment.
+- [x] Restore only that historical Blue Kaioken mapping and form-specific styling; do not alter Super Saiyan Blue or other forms.
+- [x] Verify the historical Kaioken presentation locally before synchronization.
+
+# Blue Kaioken Shared-Mount Alignment
+
+- [x] Centre the restored Blue Kaioken fighter within the historical anime-art aura frame.
+- [x] Synchronize the fighter and aura motion through the shared Kaioken mount.
+- [x] Verify the aligned presentation at desktop and mobile sizes before synchronization.
+
+# Blue Kaioken Horizontal Placement Repair
+
+- [x] Move only the visibly left-offset Blue Kaioken fighter into the centre opening of the retained historical aura artwork.
+- [x] Verify the repaired horizontal placement at desktop and mobile sizes before synchronization.
+
+# Blue Kaioken Hollow-Core Alignment
+
+- [x] Measure the actual hollow centre of the retained aura at the reported wide preview layout rather than its outer bounds.
+- [x] Align only the Kaioken fighter to that measured hollow core and verify the same wide layout plus mobile.
+
+# Blue Kaioken All-Viewport Core Alignment
+
+- [x] Reproduce Blue Kaioken at wide desktop, narrow tablet preview, and phone viewport classes.
+- [x] Add only the required form-specific responsive placement values so the fighter remains inside the aura core at every class.
+- [x] Verify the aligned Kaioken frame and shared fighter/aura motion across all viewport classes before synchronization.
+
+# Blue Kaioken Responsive Alignment Release
+
+- [ ] Synchronize the verified responsive Kaioken alignment source and required asset state to the export repository.
+- [ ] Build, commit with the required author identity, and push the release to GitHub.
+
+# Blue Kaioken Narrow-Tablet Placement Repair
+
+- [ ] Reproduce the narrow tablet preview width that still shows Goku left of the aura core.
+- [ ] Adjust only the Kaioken responsive placement at that width, then verify narrow tablet, desktop, and mobile states.
