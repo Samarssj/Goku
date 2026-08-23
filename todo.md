@@ -90,3 +90,8 @@ The inspected Kaioken source art has a green exterior rather than a red panel. T
 - [x] Rebuild Blue Kaioken as a clearly stronger red-and-cyan overdrive without a full-frame image canvas.
 - [x] Recover the complete Super Saiyan God hair silhouette without reintroducing a background box.
 - [x] Increase Super Saiyan 2 gold and lightning intensity, then verify the three refined forms on desktop and mobile.
+
+# Hair Framing Correction
+
+- [x] Preserve the current aura animation while reframing Super Saiyan God and Blue Kaioken so no hair is clipped.
+- [x] Verify both forms on desktop and mobile, then synchronize the framing-only correction.
