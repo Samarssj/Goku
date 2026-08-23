@@ -254,6 +254,21 @@ The inspected Kaioken source art has a green exterior rather than a red panel. T
 - [x] Verify the responsive composition at desktop and phone sizes.
 - [x] Configure the export repository so new commits use one consistent GitHub-recognized author identity, then build and push the release.
 
+# Published History and Commit Identity
+
+- [ ] Preserve the existing published history while using the verified single author identity for all future releases.
+
+# Phone Kaioken Aura-Core Repair
+
+- [x] Measure the visible phone-width offset between the Kaioken aura hollow centre and fixed fighter centre.
+- [x] Move only the phone Kaioken aura system left to place that hollow centre behind Goku.
+- [x] Verify the corrected composition at phone, tablet, and desktop widths before synchronization.
+
+# Phone Kaioken Aura-Core Release
+
+- [x] Synchronize the verified phone aura-core correction to the export repository.
+- [x] Build, commit with the verified identity, and push the release to GitHub.
+
 # Blue Kaioken Narrow-Tablet Placement Repair
 
 - [ ] Reproduce the narrow tablet preview width that still shows Goku left of the aura core.

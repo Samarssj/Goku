@@ -442,7 +442,7 @@ button { -webkit-tap-highlight-color: transparent; }
   .fighter-preview { right: -58px; bottom: 18px; width: 118px; transform: translate3d(0, 3px, 0) scale(0.58); opacity: 0.34; }
   .fighter-preview img { height: 218px; }
   .game.form-ssj3 .fighter-art, .game.form-kaioken .fighter-art { transform: scale(0.84); }
-  .game.character-goku.form-kaioken { --kaioken-energy-shift: clamp(-30px, calc(-12vw + 30px), -15px); }
+  .game.character-goku.form-kaioken { --kaioken-energy-shift: clamp(-85px, calc(-17vw + 10px), -54px); }
   .game.character-goku.form-kaioken .fighter-art { transform: translate3d(0, 0, 0) scale(0.84); }
   @media (min-width: 501px) {
     .game.character-goku.form-kaioken { --kaioken-energy-shift: clamp(-103px, calc(-26.15vw + 95.75px), -35px); }
