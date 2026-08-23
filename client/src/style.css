@@ -340,7 +340,7 @@ button { -webkit-tap-highlight-color: transparent; }
 .game.character-goku.form-blue .hair-form, .game.character-goku.form-blue .hair-recolour { opacity: 0; }
 .game.form-kaioken .fighter-art { filter: saturate(1.2) brightness(1.05) drop-shadow(0 0 8px rgba(88, 224, 255, 1)) drop-shadow(0 0 23px rgba(255, 61, 73, 1)) drop-shadow(0 0 43px rgba(255, 43, 56, 0.58)); transform: translateY(8px) scale(0.96); }
 .game.character-goku.form-kaioken { --kaioken-energy-shift: clamp(-140px, calc(-22.3vw + 98px), -80px); --kaioken-energy-scale: 0.88; }
-.game.character-goku.form-kaioken .fighter-art { transform: translate3d(0, 8px, 0) scale(0.96); }
+.game.character-goku.form-kaioken .fighter-art { transform: translate3d(0, 8px, 0) scale(1.45); }
 .game.form-god .aura-system { position: absolute; inset: -11% -14% -8%; z-index: 0; display: block; transform: none; }
 .game.form-god .aura-rings, .game.form-god .aura-flame { display: none; }
 .game.form-god .aura-core { width: 74%; height: 94%; background: radial-gradient(ellipse at 50% 53%, rgba(255, 243, 203, 0.82) 0%, rgba(255, 138, 76, 0.58) 22%, rgba(255, 55, 57, 0.48) 49%, transparent 76%); filter: blur(24px); opacity: 0.85; box-shadow: 0 0 54px rgba(255, 65, 53, 0.74), 0 0 114px rgba(255, 82, 45, 0.36); }
@@ -444,7 +444,7 @@ button { -webkit-tap-highlight-color: transparent; }
   .fighter-preview img { height: 218px; }
   .game.form-ssj3 .fighter-art, .game.form-kaioken .fighter-art { transform: scale(0.84); }
   .game.character-goku.form-kaioken { --kaioken-energy-shift: clamp(-145px, calc(-28vw - 15px), -120px); --kaioken-energy-lift: clamp(-45px, calc(-6vw - 8px), -30px); }
-  .game.character-goku.form-kaioken .fighter-art { transform: translate3d(0, 0, 0) scale(0.84); }
+  .game.character-goku.form-kaioken .fighter-art { transform: translate3d(0, 0, 0) scale(1.28); }
   @media (min-width: 501px) {
     .game.character-goku.form-kaioken { --kaioken-energy-shift: clamp(-103px, calc(-26.15vw + 95.75px), -35px); }
   }

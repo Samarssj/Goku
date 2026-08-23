@@ -324,6 +324,11 @@ The inspected Kaioken source art has a green exterior rather than a red panel. T
 - [x] Scale only the Kaioken aura energy inward equally around its existing centre; leave the fighter mount and all Kaioken offset variables unchanged.
 - [x] Verify the tighter energy frame at desktop and phone sizes, then build and push the refinement.
 
+# Kaioken Fighter Scale Correction
+
+- [x] Increase only the Kaioken fighter cutout scale to match the other forms while preserving its fixed centre and all aura rules.
+- [x] Verify the enlarged Kaioken fighter at desktop and phone sizes, then build and push the correction.
+
 # Super Saiyan Blue Title Clearance
 
 - [x] Lower only standard Super Saiyan Blue Goku enough for his hair to clear the current form title.
