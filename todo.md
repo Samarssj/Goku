@@ -236,6 +236,24 @@ The inspected Kaioken source art has a green exterior rather than a red panel. T
 - [ ] Synchronize the verified fixed-fighter, aura-only Kaioken composition correction to the export repository.
 - [ ] Build, commit with the required author identity, and push the correction to GitHub.
 
+# Transformation Aura Expansion and Ripple Energy
+
+- [x] Expand the shared aura light field and preserve per-form colour identities.
+- [x] Add smooth expanding energy ripples for all transformed forms without moving their fighter mounts.
+- [x] Verify the stronger aura coverage and ripple treatment locally at desktop and phone sizes.
+
+# Aura Performance Repair
+
+- [x] Remove the expensive multi-layer blur and ripple work that causes mobile stutter.
+- [x] Retain a lightweight, intense aura and single energy-ripple treatment without moving fighters.
+- [x] Verify the simplified aura treatment locally and confirm the production build passes.
+
+# Mobile Kaioken Centre and Single-Author Release
+
+- [x] Match the Kaioken mobile fighter centre to the desktop fixed-mount centre and move only aura energy around it.
+- [x] Verify the responsive composition at desktop and phone sizes.
+- [ ] Configure the export repository so new commits use one consistent GitHub-recognized author identity, then build and push the release.
+
 # Blue Kaioken Narrow-Tablet Placement Repair
 
 - [ ] Reproduce the narrow tablet preview width that still shows Goku left of the aura core.
