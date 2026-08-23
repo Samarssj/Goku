@@ -280,6 +280,18 @@ The inspected Kaioken source art has a green exterior rather than a red panel. T
 - [x] Synchronize the verified phone north-west aura adjustment to the export repository.
 - [x] Build, commit with the verified identity, and push the release to GitHub.
 
+# Vegeta Ultra Ego Artwork Replacement
+
+- [x] Inspect the current Ultra Ego render and select a substantially more intense, distinct transparent candidate.
+- [x] Map only Vegeta Ultra Ego to the selected artwork and preserve its dedicated purple form treatment.
+- [x] Verify the result locally and build it using the verified identity.
+
+# Goku Jiren-Fight Ultra Instinct Artwork Replacement
+
+- [x] Inspect the current Ultra Instinct render and prepare a distinct shirtless, battle-worn silver-haired transparent replacement.
+- [x] Map only Goku Ultra Instinct to the new Jiren-fight-inspired artwork.
+- [x] Verify both Ultra artwork mappings locally and build them with the verified identity.
+
 # Blue Kaioken Narrow-Tablet Placement Repair
 
 - [ ] Reproduce the narrow tablet preview width that still shows Goku left of the aura core.

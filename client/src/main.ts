@@ -38,7 +38,7 @@ const storage = {
   vegetaGod: '/assets/vegeta-god-alpha.png',
   vegetaBlue: '/assets/vegeta-blue-alpha.png',
   vegetaEvolved: '/assets/vegeta-blue-evolved-alpha.png',
-  vegetaEgo: '/assets/vegeta-ultra-ego-alpha.png',
+  vegetaEgo: '/manus-storage/vegeta-ultra-ego-intense_fbc9e9cd.png',
 } as const;
 
 const characters: Record<CharacterId, SaiyanCharacter> = {
@@ -55,7 +55,7 @@ const characters: Record<CharacterId, SaiyanCharacter> = {
       { id: 'god', name: 'Super Saiyan God', detail: 'Divine resonance / ember drift', power: 25_000_000, hairNote: 'Crimson hair · calm red aura', art: '/assets/goku-god-accurate-alpha.png', effect: 'embers', meter: 7 },
       { id: 'blue', name: 'Super Saiyan Blue', detail: 'God ki stabilized / energy wave field', power: 120_000_000, hairNote: 'Cyan hair · electric blue aura', art: '/assets/goku-blue-clean-alpha.png', effect: 'waves', meter: 8 },
       { id: 'kaioken', name: 'SS Blue Kaioken', detail: 'Overdrive active / heartbeat distortion', power: 500_000_000, hairNote: 'Cyan hair · crimson Kaioken overlay', art: '/assets/goku-blue-clean-alpha.png', effect: 'kaioken', meter: 10 },
-      { id: 'ultra', name: 'Ultra Instinct', detail: 'Autonomous response / divine calm', power: 1_000_000_000, hairNote: 'Silver hair · silver, blue and violet aura', art: '/assets/goku-ultra-instinct-clean-alpha.png', effect: 'ultra', meter: 12 },
+      { id: 'ultra', name: 'Ultra Instinct', detail: 'Autonomous response / divine calm', power: 1_000_000_000, hairNote: 'Silver hair · silver, blue and violet aura', art: '/manus-storage/goku-ultra-instinct-jiren-battle_d92dedf7.png', effect: 'ultra', meter: 12 },
     ],
   },
   vegeta: {
@@ -77,10 +77,6 @@ const characters: Record<CharacterId, SaiyanCharacter> = {
 };
 
 const template = document.querySelector<HTMLTemplateElement>('#game-template');
-
-const TRANSFORMATION_PRELUDE_MS = 140;
-const TRANSFORMATION_SETTLE_MS = 520;
-const TRANSFORMATION_FLASH_MS = 760;
 
 if (!template) throw new Error('Game template is unavailable.');
 document.body.append(template.content.cloneNode(true));
@@ -157,7 +153,6 @@ class TransformationGame {
   private currentIndex = 0;
   private isTransforming = false;
   private powerAnimation?: number;
-  private flashTimer?: number;
   private readonly compactMode = window.matchMedia('(max-width: 760px), (max-height: 700px)').matches;
 
   constructor() {
@@ -226,10 +221,10 @@ class TransformationGame {
     this.transformButton.disabled = true;
     this.transformButton.classList.add('is-charging');
     this.transformButton.querySelector('.button-main')!.textContent = 'CHARGING FIELD';
-    await this.wait(TRANSFORMATION_PRELUDE_MS);
+    await this.wait(115);
     this.currentIndex = (this.currentIndex + 1) % this.activeCharacter.forms.length;
     this.renderForm(this.activeForm, true);
-    await this.wait(TRANSFORMATION_SETTLE_MS);
+    await this.wait(280);
     this.transformButton.classList.remove('is-charging');
     this.transformButton.querySelector('.button-main')!.textContent = 'INITIATE NEXT FORM';
     this.transformButton.disabled = false;
@@ -265,16 +260,12 @@ class TransformationGame {
   }
 
   private renderForm(form: SaiyanForm, shouldFlash: boolean): void {
-    if (this.flashTimer) window.clearTimeout(this.flashTimer);
     this.game.className = `game character-${this.activeCharacterId} form-${form.id}`;
     if (form.effect === 'kaioken') this.game.classList.add('is-kaioken');
     if (shouldFlash) {
       this.game.classList.add('is-flashing');
       if (form.effect === 'electric' || form.effect === 'wind' || form.effect === 'kaioken' || form.effect === 'ego') this.game.classList.add('is-impact');
-      this.flashTimer = window.setTimeout(() => {
-        this.game.classList.remove('is-flashing', 'is-impact');
-        this.flashTimer = undefined;
-      }, TRANSFORMATION_FLASH_MS);
+      window.setTimeout(() => this.game.classList.remove('is-flashing', 'is-impact'), 430);
     }
 
     this.formName.textContent = form.name;
