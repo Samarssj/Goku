@@ -100,3 +100,8 @@ The inspected Kaioken source art has a green exterior rather than a red panel. T
 
 - [x] Add transparent headroom directly to the God and Blue Kaioken source renders so their hair cannot be clipped by the game’s fixed fighter canvas.
 - [x] Verify the corrected source art at deployed-equivalent desktop and mobile sizes without changing the aura animation.
+
+# Complete-Hair Source Replacement
+
+- [x] Replace the intrinsically cropped God and Blue Kaioken source art with complete-hair transparent renders.
+- [x] Verify the replacement renders preserve the current aura animation and no-box compositing on desktop and mobile.
