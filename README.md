@@ -1,5 +1,6 @@
 # Goku & Vegeta Transformation Simulator
-<img width="1440" height="795" alt="Screenshot 2026-08-23 at 02 58 16" src="https://github.com/user-attachments/assets/c89f857a-9fbb-4641-85a8-4483b8678c3c" />
+<img width="1437" height="803" alt="Screenshot 2026-08-23 at 14 53 48" src="https://github.com/user-attachments/assets/e720dd85-6238-4de9-9859-604fd78f689a" />
+
 
 <p align="center">
   <img src="./client/public/assets/energy-mark.png" width="104" alt="Energy simulator emblem" />
