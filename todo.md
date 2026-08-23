@@ -334,6 +334,11 @@ The inspected Kaioken source art has a green exterior rather than a red panel. T
 - [x] Move only the enlarged Kaioken fighter upward enough to reveal both legs; retain the current horizontal centre and aura placement.
 - [x] Verify full-leg visibility at desktop and phone sizes, then build and push the adjustment.
 
+# Kaioken Aura Energy Vertical Synchronization
+
+- [x] Move only the Kaioken aura energy upward by the same synchronized framing distance; do not change the fighter, scale, or horizontal energy offsets.
+- [x] Verify the synchronized aura-and-fighter composition at desktop and phone sizes, then build and push the update.
+
 # Super Saiyan Blue Title Clearance
 
 - [x] Lower only standard Super Saiyan Blue Goku enough for his hair to clear the current form title.
