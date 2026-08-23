@@ -292,6 +292,12 @@ The inspected Kaioken source art has a green exterior rather than a red panel. T
 - [x] Map only Goku Ultra Instinct to the new Jiren-fight-inspired artwork.
 - [x] Verify both Ultra artwork mappings locally and build them with the verified identity.
 
+# Published Ultra Artwork Loading Repair
+
+- [x] Identify deployable transparent files for both Ultra form mappings instead of the unavailable hosted URLs.
+- [x] Install the two deployable assets and remap only Ultra Ego and Ultra Instinct.
+- [x] Verify both forms load locally, rebuild, and push the production repair.
+
 # Blue Kaioken Narrow-Tablet Placement Repair
 
 - [ ] Reproduce the narrow tablet preview width that still shows Goku left of the aura core.
