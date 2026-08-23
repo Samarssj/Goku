@@ -28,21 +28,12 @@
               <div class="brand-name">Z-FORM // SIMULATOR</div>
             </div>
           </div>
-          <div class="top-status"><span class="status-dot"></span>Signal locked / 08 states</div>
+          <div class="top-status"><span class="status-dot"></span><span id="system-status">Signal locked / 09 states</span></div>
         </header>
 
         <aside class="form-rail" aria-label="Transformation sequence">
           <div class="rail-heading hud-label">Form sequence</div>
-          <ol class="forms">
-            <li class="form-item active"><span class="form-index">01</span><span class="form-caption">Base Goku</span></li>
-            <li class="form-item"><span class="form-index">02</span><span class="form-caption">Super Saiyan</span></li>
-            <li class="form-item"><span class="form-index">03</span><span class="form-caption">Super Saiyan 2</span></li>
-            <li class="form-item"><span class="form-index">04</span><span class="form-caption">Super Saiyan 3</span></li>
-            <li class="form-item"><span class="form-index">05</span><span class="form-caption">Saiyan God</span></li>
-            <li class="form-item"><span class="form-index">06</span><span class="form-caption">Saiyan Blue</span></li>
-            <li class="form-item"><span class="form-index">07</span><span class="form-caption">Blue Kaioken</span></li>
-            <li class="form-item"><span class="form-index">08</span><span class="form-caption">Ultra Instinct</span></li>
-          </ol>
+          <ol id="form-list" class="forms"></ol>
         </aside>
 
         <section class="current-readout" aria-label="Current transformation">
@@ -75,6 +66,7 @@
               <img class="anime-aura-overlay kaioken-aura-overlay" src="/assets/kaioken-anime-aura-overlay.png" alt="" />
             </div>
 
+            <div id="fighter-cycler" class="fighter-cycler">
             <div class="fighter" aria-hidden="true">
               <img id="fighter-art" class="fighter-art" src="/assets/goku-base-keyart.png" alt="" />
               <svg class="fighter-svg" viewBox="0 0 270 470" role="img" aria-label="Stylized Goku figure">
@@ -107,11 +99,21 @@
               </svg>
               <div id="character-effects" class="effects"></div>
             </div>
+            </div>
+            <aside id="fighter-preview" class="fighter-preview" aria-label="Staged next character">
+              <div class="preview-meta"><span class="preview-kicker">Staged combatant</span><strong id="preview-name">Vegeta</strong></div>
+              <img id="preview-art" src="/manus-storage/vegeta-base-alpha_119931c0.png" alt="Vegeta staged at the right side" />
+            </aside>
           </div>
           <div class="stage-scan" aria-hidden="true"><span class="scan-line"></span><span class="micro-copy">Atmosphere pressure // stable</span><span class="scan-line"></span></div>
         </section>
 
         <section class="command-zone" aria-label="Transformation controls">
+          <button id="character-select" class="character-select" type="button" aria-label="Switch to Vegeta">
+            <span class="character-select-kicker">Character select</span>
+            <span id="character-select-label" class="character-select-label">Switch to Vegeta</span>
+            <span class="character-select-cue" aria-hidden="true">↻</span>
+          </button>
           <p id="power-profile" class="command-hint">Black hair · no aura</p>
           <button id="transform-button" class="transform-button" type="button" aria-label="Transform to the next form">
             <span class="button-main">INITIATE NEXT FORM</span>

@@ -127,3 +127,20 @@ The inspected Kaioken source art has a green exterior rather than a red panel. T
 
 - [x] Recenter the accepted Super Saiyan Blue fighter inside the Kaioken energy frame without changing the character artwork.
 - [x] Verify the corrected alignment at desktop and mobile breakpoints, then synchronize the fix.
+
+# Local Goku and Vegeta Expansion
+
+- [x] Research the requested canonical Goku and Vegeta transformation distinctions, including Super Saiyan 4 and Vegeta Ultra Ego.
+- [x] Add a dual-character model with complete form cycles for Goku and Vegeta while retaining the current Goku presentation.
+- [x] Add the character selector and 3D cylinder transition with Vegeta staged at the right before switching.
+- [x] Verify every form and responsive character switch locally before requesting synchronization.
+
+# Super Saiyan God Aura Centering Correction
+
+- [x] Align the crimson God aura frame around the accepted Goku God silhouette without changing the fighter artwork.
+- [x] Verify the centered God aura on desktop and mobile in the local staging preview.
+
+# Dual-Character Release and README Update
+
+- [ ] Update the existing README for the Goku and Vegeta roster while preserving its current image.
+- [ ] Build, synchronize, commit, and push the verified dual-character and God-aura revision.

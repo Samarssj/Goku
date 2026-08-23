@@ -1,7 +1,7 @@
 /*
  * CELESTIAL BATTLE ARENA — Style contract
  * Cinematic anime key art, ink-dark observatory HUD, and transformation-owned colour.
- * Reinforce the central fighter, sparse asymmetric instruments, and tactile escalation.
+ * Reinforce the active central fighter, the staged right-side alternate combatant, and tactile escalation.
  * God and Kaioken use transparent anime-art energy overlays behind their locked character silhouettes;
  * no geometric flame, clock-ring, or full-frame compositing treatment is permitted for these two forms.
  */
@@ -200,6 +200,15 @@ button { -webkit-tap-highlight-color: transparent; }
 .anime-aura-overlay { position: absolute; z-index: 0; display: none; width: 124%; height: 130%; max-width: none; object-fit: contain; pointer-events: none; transform-origin: 50% 57%; will-change: transform, opacity; }
 
 .fighter { position: relative; z-index: 3; display: grid; width: 320px; height: 490px; place-items: end center; transform-origin: 50% 90%; will-change: transform; animation: hover-idle 5.6s ease-in-out infinite; filter: drop-shadow(0 14px 13px rgba(0, 0, 0, 0.58)); }
+.fighter-cycler { position: relative; z-index: 3; display: grid; place-items: center; width: 320px; height: 490px; transform-style: preserve-3d; perspective: 1080px; will-change: transform, opacity; }
+.fighter-cycler.is-cylindering { animation: character-cylinder 730ms var(--ease-in-out) both; }
+.fighter-preview { position: absolute; z-index: 2; right: clamp(-184px, -13vw, -78px); bottom: 0; display: grid; justify-items: center; gap: 4px; width: 202px; opacity: 0.68; pointer-events: none; transform: translate3d(0, 3px, 0) scale(0.9); transform-origin: center bottom; filter: grayscale(0.12) saturate(0.88); transition: opacity 360ms var(--ease-out), filter 360ms var(--ease-out), transform 360ms var(--ease-out); }
+.fighter-preview::before { content: ''; position: absolute; z-index: -1; inset: 21% 8% 10%; background: radial-gradient(ellipse, rgba(var(--aura-rgb), 0.27), transparent 67%); filter: blur(18px); }
+.fighter-preview:hover { opacity: 0.82; transform: translate3d(-5px, -2px, 0) scale(0.82); filter: grayscale(0) saturate(1); }
+.fighter-preview img { display: block; width: 100%; height: 284px; object-fit: contain; object-position: center bottom; filter: drop-shadow(0 13px 11px rgba(0, 0, 0, 0.72)); }
+.preview-meta { display: grid; justify-items: center; margin-top: -4px; text-align: center; text-transform: uppercase; }
+.preview-kicker { color: rgba(218, 230, 255, 0.4); font-size: 6px; letter-spacing: 0.18em; }
+.preview-meta strong { margin-top: 2px; color: var(--accent); font-family: 'Barlow Condensed', sans-serif; font-size: 15px; font-weight: 800; letter-spacing: 0.13em; }
 .fighter::before { content: ''; position: absolute; z-index: -1; left: 50%; bottom: 0; width: 70%; height: 55%; transform: translateX(-50%); background: radial-gradient(ellipse, rgba(var(--aura-rgb), 0.24), transparent 68%); filter: blur(20px); opacity: 0; transition: opacity 600ms var(--ease-in-out); }
 .fighter::after { content: ''; position: absolute; z-index: 2; top: 2%; left: 25%; width: 50%; height: 37%; border-radius: 45% 48% 42% 45%; background: radial-gradient(ellipse at 50% 55%, rgba(var(--hot-rgb), 0.78), rgba(var(--aura-rgb), 0.3) 45%, transparent 72%); opacity: 0; filter: blur(13px); mix-blend-mode: screen; pointer-events: none; transition: opacity 600ms var(--ease-in-out), transform 600ms var(--ease-in-out); }
 .fighter-art { position: relative; z-index: 1; display: block; width: 100%; height: 100%; object-fit: contain; object-position: center bottom; filter: drop-shadow(0 16px 10px rgba(0, 0, 0, 0.5)); transition: filter 650ms var(--ease-in-out), transform 650ms var(--ease-in-out); }
@@ -239,6 +248,14 @@ button { -webkit-tap-highlight-color: transparent; }
 .form-detail { color: var(--muted); font-size: 9px; letter-spacing: 0.15em; line-height: 1.5; text-transform: uppercase; }
 
 .command-zone { position: absolute; z-index: 40; bottom: 0; left: 50%; display: grid; justify-items: center; gap: 10px; width: min(400px, 88vw); padding-bottom: max(18px, env(safe-area-inset-bottom)); transform: translateX(-50%); }
+.character-select { position: relative; display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 10px; width: min(256px, 72vw); min-height: 34px; padding: 7px 11px; border: 1px solid rgba(var(--aura-rgb), 0.5); border-radius: 999px; color: var(--chrome); background: rgba(4, 8, 20, 0.72); box-shadow: inset 0 0 18px rgba(var(--aura-rgb), 0.1), 0 0 18px rgba(var(--aura-rgb), 0.18); cursor: pointer; backdrop-filter: blur(10px); transition: border-color 260ms var(--ease-out), background 260ms var(--ease-out), box-shadow 260ms var(--ease-out), transform 160ms var(--ease-out); }
+.character-select:hover { border-color: var(--accent); background: rgba(9, 15, 33, 0.9); box-shadow: inset 0 0 18px rgba(var(--aura-rgb), 0.18), 0 0 24px rgba(var(--aura-rgb), 0.34); }
+.character-select:active { transform: scale(0.97); }
+.character-select:focus-visible { outline: 2px solid var(--chrome); outline-offset: 4px; }
+.character-select:disabled { cursor: wait; opacity: 0.72; }
+.character-select-kicker { color: var(--muted); font-size: 6px; letter-spacing: 0.14em; text-transform: uppercase; }
+.character-select-label { font-family: 'Barlow Condensed', sans-serif; font-size: 15px; font-weight: 800; letter-spacing: 0.1em; text-align: center; text-transform: uppercase; }
+.character-select-cue { color: var(--accent); font-family: 'Barlow Condensed', sans-serif; font-size: 21px; line-height: 0.7; }
 .transform-button { position: relative; width: min(312px, 78vw); height: 54px; overflow: hidden; border: 1px solid rgba(255, 238, 190, 0.78); border-radius: 2px; color: #18100a; background: var(--amber); box-shadow: 0 0 0 1px rgba(255, 200, 87, 0.15), 0 0 22px rgba(255, 200, 87, 0.31), inset 0 -6px 16px rgba(162, 84, 0, 0.19); cursor: pointer; transition: color 250ms var(--ease-out), background 400ms var(--ease-out), box-shadow 400ms var(--ease-out), transform 160ms var(--ease-out); }
 .transform-button::before { content: ''; position: absolute; inset: -75% 25%; background: linear-gradient(110deg, transparent 41%, rgba(255, 255, 255, 0.7) 50%, transparent 59%); transform: translateX(-150%) rotate(12deg); transition: transform 680ms var(--ease-out); }
 .transform-button:hover { background: #ffe0a1; box-shadow: 0 0 0 1px rgba(255, 226, 162, 0.72), 0 0 36px rgba(255, 200, 87, 0.6), inset 0 -6px 16px rgba(162, 84, 0, 0.19); }
@@ -262,10 +279,13 @@ button { -webkit-tap-highlight-color: transparent; }
 .game.form-blue { --accent: #8eefff; --aura: #37c9ff; --hair: #2fbfed; --aura-rgb: 45, 200, 255; --hot-rgb: 188, 252, 255; --background-tint: 5, 48, 91; }
 .game.form-kaioken { --accent: #ff7a7a; --aura: #ff343f; --hair: #2fbfed; --aura-rgb: 255, 55, 65; --hot-rgb: 255, 210, 211; --background-tint: 88, 9, 30; }
 .game.form-ultra { --accent: #f4f7ff; --aura: #9fc8ff; --hair: #e7edf7; --aura-rgb: 191, 219, 255; --hot-rgb: 255, 255, 255; --background-tint: 50, 34, 84; }
+.game.form-ssj4 { --accent: #ff86ab; --aura: #df245d; --hair: #1c1825; --aura-rgb: 220, 35, 89; --hot-rgb: 255, 180, 204; --background-tint: 76, 8, 35; }
+.game.form-evolved { --accent: #75caff; --aura: #176fff; --hair: #1946c7; --aura-rgb: 30, 102, 255; --hot-rgb: 196, 236, 255; --background-tint: 8, 24, 101; }
+.game.form-ultraego { --accent: #f09dff; --aura: #a524d3; --hair: #7a166f; --aura-rgb: 164, 38, 211; --hot-rgb: 255, 191, 255; --background-tint: 60, 9, 79; }
 
-.game.form-ssj1 .aura-system, .game.form-ssj2 .aura-system, .game.form-ssj3 .aura-system, .game.form-god .aura-system, .game.form-blue .aura-system, .game.form-kaioken .aura-system, .game.form-ultra .aura-system { opacity: 1; }
-.game.form-ssj1 .colour-wash, .game.form-ssj2 .colour-wash, .game.form-ssj3 .colour-wash, .game.form-god .colour-wash, .game.form-blue .colour-wash, .game.form-kaioken .colour-wash, .game.form-ultra .colour-wash { opacity: 1; background: radial-gradient(ellipse at 50% 56%, rgba(var(--aura-rgb), 0.64), rgba(var(--aura-rgb), 0.2) 40%, transparent 70%); }
-.game.form-ssj1 .energy-grid, .game.form-ssj2 .energy-grid, .game.form-ssj3 .energy-grid, .game.form-god .energy-grid, .game.form-blue .energy-grid, .game.form-kaioken .energy-grid, .game.form-ultra .energy-grid { opacity: 0.28; }
+.game:not(.form-base) .aura-system { display: block; opacity: 1; }
+.game:not(.form-base) .colour-wash { opacity: 1; background: radial-gradient(ellipse at 50% 56%, rgba(var(--aura-rgb), 0.64), rgba(var(--aura-rgb), 0.2) 40%, transparent 70%); }
+.game:not(.form-base) .energy-grid { opacity: 0.28; }
 .game.form-ssj2 .aura-core, .game.form-ssj3 .aura-core { filter: blur(9px) saturate(1.3); transform: scale(1.18); }
 .game.form-ssj3 .aura-system { inset: -30% -50% -22%; }
 .game.form-ssj3 .aura-shell { animation-duration: 1.7s; }
@@ -274,7 +294,22 @@ button { -webkit-tap-highlight-color: transparent; }
 .game.form-ultra .aura-flame { opacity: 0.96; filter: blur(24px) drop-shadow(0 0 62px rgba(207, 229, 255, 1)); }
 .game.form-ultra .aura-core { background: radial-gradient(ellipse at 50% 48%, rgba(255, 255, 255, 0.82) 0%, rgba(188, 220, 255, 0.45) 33%, rgba(163, 110, 255, 0.29) 59%, transparent 76%); transform: scale(1.24); }
 .game.form-ultra .aura-shell { background: conic-gradient(from 100deg, rgba(249, 253, 255, 0.72), rgba(150, 205, 255, 0.54), rgba(166, 102, 255, 0.45), rgba(255, 255, 255, 0.74), rgba(128, 183, 255, 0.52)); filter: blur(3px); }
+.game.form-ssj4 .aura-system { inset: -20% -34% -15%; transform: scale(1.08); }
+.game.form-ssj4 .aura-core { background: radial-gradient(ellipse at 50% 50%, rgba(255, 190, 208, 0.76) 0%, rgba(229, 42, 90, 0.55) 34%, rgba(126, 6, 46, 0.2) 58%, transparent 79%); filter: blur(20px); }
+.game.form-ssj4 .aura-shell { background: radial-gradient(ellipse at center, transparent 23%, rgba(226, 33, 84, 0.75) 55%, rgba(102, 7, 47, 0.38) 69%, transparent 87%); filter: blur(15px); }
+.game.form-ssj4 .aura-flame { background: radial-gradient(ellipse at 50% 18%, rgba(255, 219, 229, 0.96) 0%, rgba(246, 73, 123, 0.83) 32%, rgba(189, 18, 66, 0.46) 58%, transparent 82%); filter: blur(18px); }
+.game.form-evolved .aura-system { inset: -18% -25% -14%; transform: scale(1.12); }
+.game.form-evolved .aura-core { background: radial-gradient(ellipse at 50% 47%, rgba(227, 248, 255, 0.9) 0%, rgba(48, 145, 255, 0.69) 30%, rgba(15, 73, 213, 0.31) 57%, transparent 79%); filter: blur(18px) saturate(1.3); }
+.game.form-evolved .aura-shell { background: radial-gradient(ellipse at center, transparent 18%, rgba(30, 103, 255, 0.72) 51%, rgba(8, 43, 173, 0.35) 68%, transparent 86%); filter: blur(14px); animation-duration: 1.35s; }
+.game.form-evolved .aura-flame { opacity: 0.98; filter: blur(16px) saturate(1.25); animation-duration: 2.25s; }
+.game.form-ultraego .aura-system { inset: -22% -34% -18%; transform: scale(1.18); }
+.game.form-ultraego .aura-core { background: radial-gradient(ellipse at 50% 48%, rgba(255, 216, 255, 0.9) 0%, rgba(207, 65, 255, 0.68) 28%, rgba(117, 13, 165, 0.38) 57%, transparent 80%); filter: blur(18px) saturate(1.3); box-shadow: 0 0 68px rgba(210, 57, 255, 0.83), 0 0 124px rgba(146, 22, 196, 0.44); }
+.game.form-ultraego .aura-shell { background: radial-gradient(ellipse at center, transparent 18%, rgba(174, 42, 218, 0.76) 53%, rgba(80, 8, 123, 0.44) 70%, transparent 87%); filter: blur(14px); animation-duration: 1.05s; }
+.game.form-ultraego .aura-flame { background: radial-gradient(ellipse at 50% 16%, rgba(255, 228, 255, 0.98) 0%, rgba(225, 75, 255, 0.91) 29%, rgba(137, 20, 185, 0.55) 58%, transparent 82%); opacity: 0.98; filter: blur(16px) saturate(1.25); animation-duration: 1.85s; }
 .game.form-blue .cosmic-bg, .game.form-kaioken .cosmic-bg, .game.form-ultra .cosmic-bg { filter: hue-rotate(14deg) saturate(1.28) contrast(1.06); opacity: 0.78; transform: scale(1.07); }
+.game.form-evolved .cosmic-bg { filter: hue-rotate(26deg) saturate(1.5) contrast(1.1); opacity: 0.8; transform: scale(1.08); }
+.game.form-ssj4 .cosmic-bg { filter: hue-rotate(324deg) saturate(1.35) contrast(1.04); }
+.game.form-ultraego .cosmic-bg { filter: hue-rotate(285deg) saturate(1.6) contrast(1.08); opacity: 0.8; }
 .game.form-god .cosmic-bg { filter: hue-rotate(310deg) saturate(1.4); }
 .game.form-ssj1 .cosmic-bg, .game.form-ssj2 .cosmic-bg, .game.form-ssj3 .cosmic-bg { filter: sepia(0.28) saturate(1.2) contrast(1.04); }
 .game.form-ssj1 .fighter::before, .game.form-ssj2 .fighter::before, .game.form-ssj3 .fighter::before, .game.form-god .fighter::before, .game.form-blue .fighter::before, .game.form-kaioken .fighter::before, .game.form-ultra .fighter::before { opacity: 1; }
@@ -302,12 +337,21 @@ button { -webkit-tap-highlight-color: transparent; }
 .game.form-god .aura-rings, .game.form-kaioken .aura-rings, .game.form-god .aura-flame, .game.form-kaioken .aura-flame { display: none; }
 .game.form-god .aura-core { width: 74%; height: 94%; background: radial-gradient(ellipse at 50% 53%, rgba(255, 243, 203, 0.82) 0%, rgba(255, 138, 76, 0.58) 22%, rgba(255, 55, 57, 0.48) 49%, transparent 76%); filter: blur(24px); opacity: 0.85; box-shadow: 0 0 54px rgba(255, 65, 53, 0.74), 0 0 114px rgba(255, 82, 45, 0.36); }
 .game.form-god .aura-shell { display: block; inset: 0 5%; background: radial-gradient(ellipse at 50% 50%, transparent 31%, rgba(255, 58, 53, 0.3) 60%, transparent 80%); filter: blur(25px); opacity: 0.76; animation-duration: 3.8s; }
-.game.form-god .god-aura-overlay { display: block; inset: 0 -12% -8%; width: auto; height: auto; opacity: 0.9; filter: saturate(1.16) drop-shadow(0 0 14px rgba(255, 91, 61, 0.62)); animation: god-aura-drift 4.6s ease-in-out infinite; }
+.game.form-god .god-aura-overlay { display: block; top: 0; right: calc(-12% + 165px); bottom: -8%; left: -165px; width: auto; height: auto; opacity: 0.9; filter: saturate(1.16) drop-shadow(0 0 14px rgba(255, 91, 61, 0.62)); animation: god-aura-drift 4.6s ease-in-out infinite; }
 .game.form-kaioken .fighter::after { display: none; }
 .game.form-kaioken .aura-core { width: 76%; height: 92%; background: radial-gradient(ellipse at 50% 48%, rgba(236, 254, 255, 0.86) 0%, rgba(43, 215, 255, 0.64) 23%, rgba(38, 172, 255, 0.28) 48%, transparent 74%); filter: blur(21px); opacity: 0.92; box-shadow: 0 0 54px rgba(44, 218, 255, 0.78), 0 0 116px rgba(255, 41, 62, 0.38); animation-duration: 1.5s; }
 .game.form-kaioken .aura-shell { display: block; inset: -5% 0; background: radial-gradient(ellipse at 50% 53%, transparent 38%, rgba(255, 44, 63, 0.57) 61%, rgba(255, 38, 54, 0.24) 73%, transparent 86%); filter: blur(25px); opacity: 0.86; animation: aura-twist 1.18s ease-in-out infinite alternate; }
 .game.form-kaioken .kaioken-aura-overlay { display: block; inset: 0 -12% -12%; width: auto; height: auto; opacity: 0.95; filter: saturate(1.18) contrast(1.04) drop-shadow(0 0 17px rgba(255, 40, 61, 0.68)); animation: kaioken-aura-surge 1.28s ease-in-out infinite; }
 .game.form-ultra .fighter-art { filter: brightness(1.06) saturate(0.8) drop-shadow(0 0 9px rgba(255, 255, 255, 1)) drop-shadow(0 0 25px rgba(170, 207, 255, 0.88)) drop-shadow(0 0 43px rgba(160, 103, 255, 0.42)); transform: scale(1.025); }
+.game.form-ssj4 .fighter-art { filter: saturate(1.18) drop-shadow(0 0 12px rgba(255, 94, 139, 0.94)) drop-shadow(0 0 38px rgba(197, 17, 72, 0.64)); transform: scale(1.03); }
+.game.form-evolved .fighter-art { filter: saturate(1.22) brightness(1.06) drop-shadow(0 0 12px rgba(104, 203, 255, 1)) drop-shadow(0 0 43px rgba(20, 81, 255, 0.7)); transform: scale(1.035); }
+.game.form-ultraego .fighter-art { filter: saturate(1.24) brightness(1.05) drop-shadow(0 0 13px rgba(246, 152, 255, 1)) drop-shadow(0 0 48px rgba(161, 31, 217, 0.76)); transform: scale(1.04); }
+.game.character-vegeta .fighter::before, .game.character-vegeta .fighter::after, .game.character-vegeta .hair-form, .game.character-vegeta .hair-recolour { display: none !important; }
+.game.character-vegeta .fighter-art { object-position: center bottom !important; clip-path: none !important; -webkit-mask-image: none !important; mask-image: none !important; mix-blend-mode: normal !important; transform: none !important; }
+.game.character-vegeta.form-ssj3 .fighter-art, .game.character-vegeta.form-ssj4 .fighter-art { transform: scale(0.98) !important; }
+.game.character-vegeta.form-blue .fighter-art { transform: scale(0.94) !important; }
+.game.character-vegeta.form-evolved .fighter-art, .game.character-vegeta.form-ultraego .fighter-art { transform: scale(0.97) !important; }
+.game.character-vegeta .god-aura-overlay, .game.character-vegeta .kaioken-aura-overlay { display: none !important; }
 .game.form-ssj1 .energy-rim, .game.form-ssj2 .energy-rim, .game.form-ssj3 .energy-rim, .game.form-god .energy-rim, .game.form-blue .energy-rim, .game.form-kaioken .energy-rim { opacity: 0.72; }
 .game.form-ssj1 .hair-highlight, .game.form-ssj2 .hair-highlight, .game.form-ssj3 .hair-highlight, .game.form-god .hair-highlight, .game.form-blue .hair-highlight, .game.form-kaioken .hair-highlight { opacity: 0.3; }
 .game.form-ssj2 .eye-glow, .game.form-ssj3 .eye-glow, .game.form-kaioken .eye-glow { opacity: 0.86; }
@@ -323,6 +367,7 @@ button { -webkit-tap-highlight-color: transparent; }
 @keyframes kaioken-fighter { 0%,100% { transform: translateY(4px) scale(1); } 50% { transform: translateY(-8px) scale(1.025); } }
 @keyframes god-aura-drift { 0%,100% { transform: translate3d(0, 8px, 0) scale(0.98, 0.96); opacity: 0.76; } 46% { transform: translate3d(-4px, -9px, 0) scale(1.035, 1.06); opacity: 1; } 72% { transform: translate3d(5px, -2px, 0) scale(1.01, 1.02); opacity: 0.88; } }
 @keyframes kaioken-aura-surge { 0%,100% { transform: translate3d(-96px, 9px, 0) scale(0.96, 0.93); opacity: 0.79; } 40% { transform: translate3d(-101px, -10px, 0) scale(1.07, 1.12); opacity: 1; } 70% { transform: translate3d(-90px, -3px, 0) scale(1.025, 1.04); opacity: 0.88; } }
+@keyframes character-cylinder { 0% { transform: rotateY(0deg) translateZ(0) scale(1); opacity: 1; } 42% { transform: rotateY(86deg) translateZ(-70px) scale(0.88); opacity: 0.08; } 43% { transform: rotateY(-86deg) translateZ(-70px) scale(0.88); opacity: 0.08; } 100% { transform: rotateY(0deg) translateZ(0) scale(1); opacity: 1; } }
 @keyframes aura-breathe { 0%,100% { transform: scale(0.88, 0.94); opacity: 0.68; } 50% { transform: scale(1.24, 1.13); opacity: 1; } }
 @keyframes aura-twist { 0% { transform: rotate(-3deg) scale(0.96, 0.98); } 50% { transform: rotate(2deg) scale(1.08, 1.03); } 100% { transform: rotate(-1deg) scale(1.02, 1.08); } }
 @keyframes flame-sway { 0%,100% { transform: translate3d(0, 10px, 0) rotate(-3deg) scale(0.9, 0.9); opacity: 0.64; } 42% { transform: translate3d(10px, -16px, 0) rotate(5deg) scale(1.14, 1.2); opacity: 1; } 72% { transform: translate3d(-7px, -4px, 0) rotate(-4deg) scale(1.05, 1.08); opacity: 0.82; } }
@@ -370,10 +415,14 @@ button { -webkit-tap-highlight-color: transparent; }
   .meter i { height: 3px; }
   .power-meta { display: none; }
   .character-platform { width: 292px; height: 410px; transform: translateY(5vh) scale(0.78); }
+  .fighter-cycler { width: 320px; height: 490px; }
+  .fighter-preview { right: -58px; bottom: 18px; width: 118px; transform: translate3d(0, 3px, 0) scale(0.58); opacity: 0.34; }
+  .fighter-preview img { height: 218px; }
   .game.form-ssj3 .fighter-art, .game.form-kaioken .fighter-art { transform: scale(0.84); }
   .stage-ellipse { bottom: 16%; width: 115vw; }
   .stage-scan { display: none; }
   .command-zone { gap: 6px; }
+  .character-select { width: min(226px, 72vw); min-height: 31px; padding: 6px 10px; }
   .transform-button { height: 48px; }
   .button-main { font-size: 21px; }
   .command-hint { font-size: 7px; }
