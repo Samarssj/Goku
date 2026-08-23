@@ -24,9 +24,9 @@ const forms: GokuForm[] = [
   { id: 'ssj1', name: 'Super Saiyan', detail: 'Solar ignition / aura active', power: 450_000, hairNote: 'Golden hair · yellow aura', art: '/assets/goku-ssj1-clean-alpha.png', effect: 'gold', meter: 3 },
   { id: 'ssj2', name: 'Super Saiyan 2', detail: 'Voltage breach / lightning active', power: 900_000, hairNote: 'Bright gold · electric sparks', art: '/assets/goku-ssj2-clean-alpha.png', effect: 'electric', meter: 5 },
   { id: 'ssj3', name: 'Super Saiyan 3', detail: 'Limit release / wind shear detected', power: 3_600_000, hairNote: 'Long golden hair · flowing aura', art: '/assets/goku-ssj3-grabcut-alpha.png', effect: 'wind', meter: 7 },
-  { id: 'god', name: 'Super Saiyan God', detail: 'Divine resonance / ember drift', power: 25_000_000, hairNote: 'Crimson hair · elegant red aura', art: '/assets/goku-god-repaired-rembg.png', effect: 'embers', meter: 8 },
+  { id: 'god', name: 'Super Saiyan God', detail: 'Divine resonance / ember drift', power: 25_000_000, hairNote: 'Crimson hair · elegant red aura', art: '/assets/goku-god-accurate-alpha.png', effect: 'embers', meter: 8 },
   { id: 'blue', name: 'Super Saiyan Blue', detail: 'God ki stabilized / energy wave field', power: 120_000_000, hairNote: 'Cyan hair · blue aura', art: '/assets/goku-blue-clean-alpha.png', effect: 'waves', meter: 10 },
-  { id: 'kaioken', name: 'SS Blue Kaioken', detail: 'Overdrive active / heartbeat distortion', power: 500_000_000, hairNote: 'Cyan hair · red Kaioken overlay', art: '/assets/goku-kaioken-repaired-rembg.png', effect: 'kaioken', meter: 12 },
+  { id: 'kaioken', name: 'SS Blue Kaioken', detail: 'Overdrive active / heartbeat distortion', power: 500_000_000, hairNote: 'Cyan hair · red Kaioken overlay', art: '/assets/goku-blue-clean-alpha.png', effect: 'kaioken', meter: 12 },
   { id: 'ultra', name: 'Ultra Instinct', detail: 'Autonomous response / divine calm', power: 1_000_000_000, hairNote: 'Silver hair · silver, blue and violet aura', art: '/assets/goku-ultra-instinct-clean-alpha.png', effect: 'ultra', meter: 12 },
 ];
 

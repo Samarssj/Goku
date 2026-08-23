@@ -105,3 +105,9 @@ The inspected Kaioken source art has a green exterior rather than a red panel. T
 
 - [x] Replace the intrinsically cropped God and Blue Kaioken source art with complete-hair transparent renders.
 - [x] Verify the replacement renders preserve the current aura animation and no-box compositing on desktop and mobile.
+
+# Form-Accurate God and Kaioken Correction
+
+- [x] Replace God with a short, base-style crimson-hair render and no oversized spikes.
+- [x] Replace Blue Kaioken with a proportionate Super Saiyan Blue render plus a visibly animated red-cyan Kaioken overdrive.
+- [x] Verify no-box compositing, hair accuracy, and Kaioken separation from Blue on desktop and mobile.
