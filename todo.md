@@ -252,7 +252,7 @@ The inspected Kaioken source art has a green exterior rather than a red panel. T
 
 - [x] Match the Kaioken mobile fighter centre to the desktop fixed-mount centre and move only aura energy around it.
 - [x] Verify the responsive composition at desktop and phone sizes.
-- [ ] Configure the export repository so new commits use one consistent GitHub-recognized author identity, then build and push the release.
+- [x] Configure the export repository so new commits use one consistent GitHub-recognized author identity, then build and push the release.
 
 # Blue Kaioken Narrow-Tablet Placement Repair
 
