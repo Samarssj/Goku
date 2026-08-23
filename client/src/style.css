@@ -336,14 +336,15 @@ button { -webkit-tap-highlight-color: transparent; }
 .game.character-goku.form-blue .fighter-art { object-position: center bottom; mix-blend-mode: normal; -webkit-mask-image: none; mask-image: none; filter: saturate(1.22) drop-shadow(0 0 10px rgba(107, 236, 255, 1)) drop-shadow(0 0 34px rgba(45, 195, 255, 0.62)); transform: translateY(-56px) scale(0.92); }
 .game.character-goku.form-blue .hair-form, .game.character-goku.form-blue .hair-recolour { opacity: 0; }
 .game.form-kaioken .fighter-art { filter: saturate(1.2) brightness(1.05) drop-shadow(0 0 8px rgba(88, 224, 255, 1)) drop-shadow(0 0 23px rgba(255, 61, 73, 1)) drop-shadow(0 0 43px rgba(255, 43, 56, 0.58)); transform: translateY(8px) scale(0.96); }
-.game.character-goku.form-kaioken .fighter-art { transform: translate3d(clamp(80px, calc(22.3vw - 98px), 140px), 8px, 0) scale(0.96); }
+.game.character-goku.form-kaioken { --kaioken-energy-shift: clamp(-140px, calc(-22.3vw + 98px), -80px); }
+.game.character-goku.form-kaioken .fighter-art { transform: translate3d(0, 8px, 0) scale(0.96); }
 .game.form-god .aura-system { position: absolute; inset: -11% -14% -8%; z-index: 0; display: block; transform: none; }
 .game.form-god .aura-rings, .game.form-god .aura-flame { display: none; }
 .game.form-god .aura-core { width: 74%; height: 94%; background: radial-gradient(ellipse at 50% 53%, rgba(255, 243, 203, 0.82) 0%, rgba(255, 138, 76, 0.58) 22%, rgba(255, 55, 57, 0.48) 49%, transparent 76%); filter: blur(24px); opacity: 0.85; box-shadow: 0 0 54px rgba(255, 65, 53, 0.74), 0 0 114px rgba(255, 82, 45, 0.36); }
 .game.form-god .aura-shell { display: block; inset: 0 5%; background: radial-gradient(ellipse at 50% 50%, transparent 31%, rgba(255, 58, 53, 0.3) 60%, transparent 80%); filter: blur(25px); opacity: 0.76; animation-duration: 3.8s; }
 .game.form-god .god-aura-overlay { display: block; top: 0; right: calc(-12% + 165px); bottom: -8%; left: -165px; width: auto; height: auto; opacity: 0.9; filter: saturate(1.16) drop-shadow(0 0 14px rgba(255, 91, 61, 0.62)); animation: god-aura-drift 4.6s ease-in-out infinite; }
 .game.form-kaioken .fighter::after { display: none; }
-.game.form-kaioken .aura-system { position: absolute; inset: -11% -14% -8%; z-index: 0; display: block; transform: none; }
+.game.form-kaioken .aura-system { position: absolute; inset: -11% -14% -8%; z-index: 0; display: block; transform: translate3d(var(--kaioken-energy-shift, 0px), 0, 0); }
 .game.form-kaioken .aura-rings, .game.form-kaioken .aura-flame { display: none; }
 .game.form-kaioken .aura-core { width: 76%; height: 92%; background: radial-gradient(ellipse at 50% 48%, rgba(236, 254, 255, 0.86) 0%, rgba(43, 215, 255, 0.64) 23%, rgba(38, 172, 255, 0.28) 48%, transparent 74%); filter: blur(21px); opacity: 0.92; box-shadow: 0 0 54px rgba(44, 218, 255, 0.78), 0 0 116px rgba(255, 41, 62, 0.38); animation-duration: 1.5s; }
 .game.form-kaioken .aura-shell { display: block; inset: -5% 0; background: radial-gradient(ellipse at 50% 53%, transparent 38%, rgba(255, 44, 63, 0.57) 61%, rgba(255, 38, 54, 0.24) 73%, transparent 86%); filter: blur(25px); opacity: 0.86; animation: aura-twist 1.18s ease-in-out infinite alternate; }
@@ -435,9 +436,10 @@ button { -webkit-tap-highlight-color: transparent; }
   .fighter-preview { right: -58px; bottom: 18px; width: 118px; transform: translate3d(0, 3px, 0) scale(0.58); opacity: 0.34; }
   .fighter-preview img { height: 218px; }
   .game.form-ssj3 .fighter-art, .game.form-kaioken .fighter-art { transform: scale(0.84); }
-  .game.character-goku.form-kaioken .fighter-art { transform: translate3d(clamp(0px, calc(28vw - 105px), 38px), 0, 0) scale(0.84); }
+  .game.character-goku.form-kaioken { --kaioken-energy-shift: clamp(-38px, calc(-28vw + 105px), 0px); }
+  .game.character-goku.form-kaioken .fighter-art { transform: translate3d(0, 0, 0) scale(0.84); }
   @media (min-width: 501px) {
-    .game.character-goku.form-kaioken .fighter-art { transform: translate3d(clamp(35px, calc(26.15vw - 95.75px), 103px), 0, 0) scale(0.84); }
+    .game.character-goku.form-kaioken { --kaioken-energy-shift: clamp(-103px, calc(-26.15vw + 95.75px), -35px); }
   }
   .stage-ellipse { bottom: 16%; width: 115vw; }
   .stage-scan { display: none; }

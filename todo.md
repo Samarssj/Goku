@@ -225,6 +225,17 @@ The inspected Kaioken source art has a green exterior rather than a red panel. T
 - [ ] Synchronize the verified responsive Kaioken alignment source and required asset state to the export repository.
 - [ ] Build, commit with the required author identity, and push the release to GitHub.
 
+# Blue Kaioken Fixed Fighter, Aura-Only Alignment
+
+- [x] Restore Blue Kaioken Goku to the same fixed centre mount used by Ultra Instinct at every viewport.
+- [x] Reposition only the historical Kaioken aura energy to surround that fixed fighter centre across desktop, tablet, and phone.
+- [x] Verify the fixed fighter and aligned energy composition locally before synchronization.
+
+# Blue Kaioken Fixed-Mount Release
+
+- [ ] Synchronize the verified fixed-fighter, aura-only Kaioken composition correction to the export repository.
+- [ ] Build, commit with the required author identity, and push the correction to GitHub.
+
 # Blue Kaioken Narrow-Tablet Placement Repair
 
 - [ ] Reproduce the narrow tablet preview width that still shows Goku left of the aura core.
