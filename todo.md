@@ -122,3 +122,8 @@ The inspected Kaioken source art has a green exterior rather than a red panel. T
 - [x] Remove the custom geometric flame treatment around God and Blue Kaioken without changing either character body.
 - [x] Restore smooth layered anime-style aura motion using transparent anime-art overlays with form-appropriate crimson, cyan, and red energy.
 - [x] Verify aura fidelity and no-box compositing on desktop and mobile, then synchronize the correction.
+
+# Kaioken Aura Centering Correction
+
+- [x] Recenter the accepted Super Saiyan Blue fighter inside the Kaioken energy frame without changing the character artwork.
+- [x] Verify the corrected alignment at desktop and mobile breakpoints, then synchronize the fix.
