@@ -347,7 +347,7 @@ button { -webkit-tap-highlight-color: transparent; }
 .game.form-god .aura-shell { display: block; inset: 0 5%; background: radial-gradient(ellipse at 50% 50%, transparent 31%, rgba(255, 58, 53, 0.3) 60%, transparent 80%); filter: blur(25px); opacity: 0.76; animation-duration: 3.8s; }
 .game.form-god .god-aura-overlay { display: block; top: 0; right: calc(-12% + 165px); bottom: -8%; left: -165px; width: auto; height: auto; opacity: 0.9; filter: saturate(1.16) drop-shadow(0 0 14px rgba(255, 91, 61, 0.62)); animation: god-aura-drift 4.6s ease-in-out infinite; }
 .game.form-kaioken .fighter::after { display: none; }
-.game.form-kaioken .aura-system { position: absolute; inset: -11% -14% -8%; z-index: 0; display: block; transform: translate3d(var(--kaioken-energy-shift, 0px), 0, 0); }
+.game.form-kaioken .aura-system { position: absolute; inset: -11% -14% -8%; z-index: 0; display: block; transform: translate3d(var(--kaioken-energy-shift, 0px), var(--kaioken-energy-lift, 0px), 0); }
 .game.form-kaioken .aura-rings, .game.form-kaioken .aura-flame { display: none; }
 .game.form-kaioken .aura-core { width: 76%; height: 92%; background: radial-gradient(ellipse at 50% 48%, rgba(236, 254, 255, 0.86) 0%, rgba(43, 215, 255, 0.64) 23%, rgba(38, 172, 255, 0.28) 48%, transparent 74%); filter: blur(21px); opacity: 0.92; box-shadow: 0 0 54px rgba(44, 218, 255, 0.78), 0 0 116px rgba(255, 41, 62, 0.38); animation-duration: 1.5s; }
 .game.form-kaioken .aura-shell { display: block; inset: -5% 0; background: radial-gradient(ellipse at 50% 53%, transparent 38%, rgba(255, 44, 63, 0.57) 61%, rgba(255, 38, 54, 0.24) 73%, transparent 86%); filter: blur(25px); opacity: 0.86; animation: aura-twist 1.18s ease-in-out infinite alternate; }
@@ -442,7 +442,7 @@ button { -webkit-tap-highlight-color: transparent; }
   .fighter-preview { right: -58px; bottom: 18px; width: 118px; transform: translate3d(0, 3px, 0) scale(0.58); opacity: 0.34; }
   .fighter-preview img { height: 218px; }
   .game.form-ssj3 .fighter-art, .game.form-kaioken .fighter-art { transform: scale(0.84); }
-  .game.character-goku.form-kaioken { --kaioken-energy-shift: clamp(-85px, calc(-17vw + 10px), -54px); }
+  .game.character-goku.form-kaioken { --kaioken-energy-shift: clamp(-145px, calc(-28vw - 15px), -120px); --kaioken-energy-lift: clamp(-45px, calc(-6vw - 8px), -30px); }
   .game.character-goku.form-kaioken .fighter-art { transform: translate3d(0, 0, 0) scale(0.84); }
   @media (min-width: 501px) {
     .game.character-goku.form-kaioken { --kaioken-energy-shift: clamp(-103px, calc(-26.15vw + 95.75px), -35px); }

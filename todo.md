@@ -269,6 +269,17 @@ The inspected Kaioken source art has a green exterior rather than a red panel. T
 - [x] Synchronize the verified phone aura-core correction to the export repository.
 - [x] Build, commit with the verified identity, and push the release to GitHub.
 
+# Phone Kaioken North-West Aura Adjustment
+
+- [x] Measure the visible phone-width north-west displacement needed for the aura core.
+- [x] Move only the phone Kaioken aura system up and left around the unchanged fighter.
+- [x] Verify the corrected phone composition while preserving tablet and desktop layouts.
+
+# Phone Kaioken North-West Aura Release
+
+- [x] Synchronize the verified phone north-west aura adjustment to the export repository.
+- [x] Build, commit with the verified identity, and push the release to GitHub.
+
 # Blue Kaioken Narrow-Tablet Placement Repair
 
 - [ ] Reproduce the narrow tablet preview width that still shows Goku left of the aura core.
