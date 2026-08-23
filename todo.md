@@ -84,3 +84,9 @@ The inspected Kaioken source art has a green exterior rather than a red panel. T
 - [x] Inspect the shared character rendering path causing a rectangular canvas across every transformation.
 - [x] Restore transparent character compositing across all eight forms without reducing the cinematic aura or interaction timing.
 - [x] Verify every form at desktop and mobile sizes, then synchronize the correction to GitHub.
+
+# Form Intensity Refinement
+
+- [x] Rebuild Blue Kaioken as a clearly stronger red-and-cyan overdrive without a full-frame image canvas.
+- [x] Recover the complete Super Saiyan God hair silhouette without reintroducing a background box.
+- [x] Increase Super Saiyan 2 gold and lightning intensity, then verify the three refined forms on desktop and mobile.
