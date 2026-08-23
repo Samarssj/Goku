@@ -95,3 +95,8 @@ The inspected Kaioken source art has a green exterior rather than a red panel. T
 
 - [x] Preserve the current aura animation while reframing Super Saiyan God and Blue Kaioken so no hair is clipped.
 - [x] Verify both forms on desktop and mobile, then synchronize the framing-only correction.
+
+# Source Hair Headroom Correction
+
+- [x] Add transparent headroom directly to the God and Blue Kaioken source renders so their hair cannot be clipped by the game’s fixed fighter canvas.
+- [x] Verify the corrected source art at deployed-equivalent desktop and mobile sizes without changing the aura animation.
