@@ -54,7 +54,7 @@ const characters: Record<CharacterId, SaiyanCharacter> = {
       { id: 'ssj4', name: 'Super Saiyan 4', detail: 'Primal resonance / tail signature', power: 12_000_000, hairNote: 'Wild black hair · crimson fur · tail', art: storage.gokuSsj4, effect: 'primal', meter: 6 },
       { id: 'god', name: 'Super Saiyan God', detail: 'Divine resonance / ember drift', power: 25_000_000, hairNote: 'Crimson hair · calm red aura', art: '/assets/goku-god-accurate-alpha.png', effect: 'embers', meter: 7 },
       { id: 'blue', name: 'Super Saiyan Blue', detail: 'God ki stabilized / energy wave field', power: 120_000_000, hairNote: 'Cyan hair · electric blue aura', art: '/assets/goku-blue-clean-alpha.png', effect: 'waves', meter: 8 },
-      { id: 'kaioken', name: 'SS Blue Kaioken', detail: 'Overdrive active / heartbeat distortion', power: 500_000_000, hairNote: 'Cyan hair · crimson Kaioken overlay', art: '/assets/goku-blue-clean-alpha.png', effect: 'kaioken', meter: 10 },
+      { id: 'kaioken', name: 'SS Blue Kaioken', detail: 'Overdrive active / heartbeat distortion', power: 500_000_000, hairNote: 'Cyan hair · crimson Kaioken overlay', art: '/assets/goku-ssb-kaioken-user-selected-cutout.png', effect: 'kaioken', meter: 10 },
       { id: 'ultra', name: 'Ultra Instinct', detail: 'Autonomous response / divine calm', power: 1_000_000_000, hairNote: 'Silver hair · silver, blue and violet aura', art: '/assets/goku-ultra-instinct-jiren-battle-alpha.png', effect: 'ultra', meter: 12 },
     ],
   },

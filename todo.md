@@ -308,6 +308,27 @@ The inspected Kaioken source art has a green exterior rather than a red panel. T
 - [x] Retrieve the Ultra Ego image from the user-provided link and prepare it for static deployment with dark-background compositing.
 - [x] Replace only the Ultra Ego artwork mapping, verify it locally and in the production build, then push the update.
 
+# User-Selected SS Blue Kaioken Artwork
+
+- [x] Retrieve the user-selected Kaioken Goku image and prepare it as a deployable static asset.
+- [x] Replace only the Kaioken Goku image mapping; do not change the fixed fighter mount, aura energy offsets, aura movement, or other forms.
+- [x] Verify the Kaioken art and retained aura position at desktop and phone sizes, then build and push the update.
+
+## No-Box Requirement
+
+- [x] Ensure the selected Kaioken Goku artwork has a clean transparent alpha edge with no rectangular image background at desktop and phone viewports.
+- [x] Recheck the current Ultra Ego Vegeta artwork for clean transparent compositing with no rectangular image background at desktop and phone viewports.
+
+# Kaioken Aura-Frame Tightening
+
+- [x] Scale only the Kaioken aura energy inward equally around its existing centre; leave the fighter mount and all Kaioken offset variables unchanged.
+- [x] Verify the tighter energy frame at desktop and phone sizes, then build and push the refinement.
+
+# Super Saiyan Blue Title Clearance
+
+- [x] Lower only standard Super Saiyan Blue Goku enough for his hair to clear the current form title.
+- [x] Verify the title clearance at desktop and phone sizes without altering the Blue aura or any other form.
+
 ## Baked-Backdrop Compositing Repair
 
 - [x] Remove the selected image’s dark square backdrop while retaining Vegeta’s exact pose, hair, clothing, violet lightning, and creator mark.
