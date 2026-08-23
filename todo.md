@@ -116,3 +116,9 @@ The inspected Kaioken source art has a green exterior rather than a red panel. T
 
 - [x] Keep the accepted God and Blue Kaioken character structures locked while restoring intense flame auras around them.
 - [x] Verify the aura-only refinement on desktop and mobile, then synchronize it to GitHub.
+
+# Anime-Aura Fidelity Correction
+
+- [x] Remove the custom geometric flame treatment around God and Blue Kaioken without changing either character body.
+- [x] Restore smooth layered anime-style aura motion using transparent anime-art overlays with form-appropriate crimson, cyan, and red energy.
+- [x] Verify aura fidelity and no-box compositing on desktop and mobile, then synchronize the correction.
