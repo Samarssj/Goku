@@ -144,3 +144,23 @@ The inspected Kaioken source art has a green exterior rather than a red panel. T
 
 - [x] Update the existing README for the Goku and Vegeta roster while preserving its current image.
 - [x] Build, synchronize, commit, and push the verified dual-character and God-aura revision.
+
+# 3D Character-Switch Refinement
+
+- [x] Replace the flat character switch with a layered 3D cylinder transition using perspective, depth, silhouette, and lighting changes.
+- [x] Verify the revised 3D switch locally at desktop and mobile sizes before any synchronization.
+
+# Character-Switch Composition Repair
+
+- [x] Diagnose the recording and remove the duplicated/awkward fighter presentation from the switch.
+- [x] Replace the failed effect with a clean, cinematic depth transition and verify it locally before any synchronization.
+
+# Expansive Goku Aura Restoration
+
+- [x] Restore a broad full-stage cinematic aura field for Goku’s transformed forms using transparent layered light rather than image-frame overlays.
+- [x] Restore Blue Kaioken as a distinctly larger cyan inner field with a violent crimson outer overdrive, without any box boundary.
+- [x] Verify the reference-matched aura coverage and clean compositing locally before synchronization.
+
+# Expansive Aura Release
+
+- [x] Synchronize, build, commit, and push the verified expansive Goku aura and Blue Kaioken restoration.

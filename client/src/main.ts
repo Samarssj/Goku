@@ -235,16 +235,18 @@ class TransformationGame {
     if (this.isTransforming) return;
     this.isTransforming = true;
     this.characterButton.disabled = true;
+    const nextCharacterId: CharacterId = this.activeCharacterId === 'goku' ? 'vegeta' : 'goku';
     this.game.classList.add('is-character-switching');
     this.fighterCycler.classList.add('is-cylindering');
-    await this.wait(310);
-    this.activeCharacterId = this.activeCharacterId === 'goku' ? 'vegeta' : 'goku';
+    await this.wait(340);
+    this.activeCharacterId = nextCharacterId;
     this.currentIndex = 0;
     this.populateFormRail();
     this.renderCharacter(false);
-    await this.wait(420);
+    this.game.classList.add('is-character-arriving');
+    await this.wait(500);
     this.fighterCycler.classList.remove('is-cylindering');
-    this.game.classList.remove('is-character-switching');
+    this.game.classList.remove('is-character-switching', 'is-character-arriving');
     this.characterButton.disabled = false;
     this.isTransforming = false;
   }
