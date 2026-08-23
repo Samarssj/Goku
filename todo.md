@@ -142,5 +142,5 @@ The inspected Kaioken source art has a green exterior rather than a red panel. T
 
 # Dual-Character Release and README Update
 
-- [ ] Update the existing README for the Goku and Vegeta roster while preserving its current image.
-- [ ] Build, synchronize, commit, and push the verified dual-character and God-aura revision.
+- [x] Update the existing README for the Goku and Vegeta roster while preserving its current image.
+- [x] Build, synchronize, commit, and push the verified dual-character and God-aura revision.
