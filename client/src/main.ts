@@ -38,7 +38,7 @@ const storage = {
   vegetaGod: '/assets/vegeta-god-alpha.png',
   vegetaBlue: '/assets/vegeta-blue-alpha.png',
   vegetaEvolved: '/assets/vegeta-blue-evolved-alpha.png',
-  vegetaEgo: '/assets/vegeta-ultra-ego-intense-alpha.png',
+  vegetaEgo: '/assets/vegeta-ultra-ego-compact-hair-alpha.png',
 } as const;
 
 const characters: Record<CharacterId, SaiyanCharacter> = {
@@ -71,7 +71,7 @@ const characters: Record<CharacterId, SaiyanCharacter> = {
       { id: 'god', name: 'Super Saiyan God', detail: 'God ki focus / red ember field', power: 65_000_000, hairNote: 'Lean crimson hair · divine red ki', art: storage.vegetaGod, effect: 'embers', meter: 7 },
       { id: 'blue', name: 'Super Saiyan Blue', detail: 'God ki perfected / azure field', power: 260_000_000, hairNote: 'Cyan hair · blue flame aura', art: storage.vegetaBlue, effect: 'waves', meter: 8 },
       { id: 'evolved', name: 'SS Blue Evolved', detail: 'Limits shattered / royal blue surge', power: 750_000_000, hairNote: 'Royal blue hair · denser star-glint aura', art: storage.vegetaEvolved, effect: 'evolved', meter: 10 },
-      { id: 'ultraego', name: 'Ultra Ego', detail: 'Destroyer focus / purple overdrive', power: 1_600_000_000, hairNote: 'Tyrian purple hair · magenta eyes · destroyer aura', art: storage.vegetaEgo, effect: 'ego', meter: 12 },
+      { id: 'ultraego', name: 'Ultra Ego', detail: 'Destroyer focus / purple overdrive', power: 1_600_000_000, hairNote: 'Compact purple spikes · magenta eyes · destroyer aura', art: storage.vegetaEgo, effect: 'ego', meter: 12 },
     ],
   },
 };

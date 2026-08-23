@@ -298,6 +298,11 @@ The inspected Kaioken source art has a green exterior rather than a red panel. T
 - [x] Install the two deployable assets and remap only Ultra Ego and Ultra Instinct.
 - [x] Verify both forms load locally, rebuild, and push the production repair.
 
+# Ultra Ego Hair Accuracy Repair
+
+- [x] Replace only Ultra Ego with a compact, swept-back purple hair silhouette that reads distinctly from Super Saiyan Blue.
+- [x] Verify the corrected transparent Ultra Ego cutout locally, rebuild, and push the repair.
+
 # Blue Kaioken Narrow-Tablet Placement Repair
 
 - [ ] Reproduce the narrow tablet preview width that still shows Goku left of the aura core.
