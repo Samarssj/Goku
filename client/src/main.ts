@@ -38,7 +38,7 @@ const storage = {
   vegetaGod: '/assets/vegeta-god-alpha.png',
   vegetaBlue: '/assets/vegeta-blue-alpha.png',
   vegetaEvolved: '/assets/vegeta-blue-evolved-alpha.png',
-  vegetaEgo: '/assets/vegeta-ultra-ego-compact-hair-alpha.png',
+  vegetaEgo: '/assets/vegeta-ultra-ego-user-selected-cutout.png',
 } as const;
 
 const characters: Record<CharacterId, SaiyanCharacter> = {

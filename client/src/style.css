@@ -361,6 +361,7 @@ button { -webkit-tap-highlight-color: transparent; }
 .game.character-vegeta.form-ssj3 .fighter-art, .game.character-vegeta.form-ssj4 .fighter-art { transform: scale(0.98) !important; }
 .game.character-vegeta.form-blue .fighter-art { transform: scale(0.94) !important; }
 .game.character-vegeta.form-evolved .fighter-art, .game.character-vegeta.form-ultraego .fighter-art { transform: scale(0.97) !important; }
+.game.character-vegeta.form-ultraego .fighter-art { mix-blend-mode: normal !important; filter: saturate(1.14) brightness(1.08) drop-shadow(0 0 13px rgba(246, 152, 255, 1)) drop-shadow(0 0 48px rgba(161, 31, 217, 0.76)); transform: scale(1.04) !important; }
 .game.character-vegeta .god-aura-overlay, .game.character-vegeta .kaioken-aura-overlay { display: none !important; }
 .game.form-ssj1 .energy-rim, .game.form-ssj2 .energy-rim, .game.form-ssj3 .energy-rim, .game.form-god .energy-rim, .game.form-blue .energy-rim, .game.form-kaioken .energy-rim { opacity: 0.72; }
 .game.form-ssj1 .hair-highlight, .game.form-ssj2 .hair-highlight, .game.form-ssj3 .hair-highlight, .game.form-god .hair-highlight, .game.form-blue .hair-highlight, .game.form-kaioken .hair-highlight { opacity: 0.3; }

@@ -303,6 +303,15 @@ The inspected Kaioken source art has a green exterior rather than a red panel. T
 - [x] Replace only Ultra Ego with a compact, swept-back purple hair silhouette that reads distinctly from Super Saiyan Blue.
 - [x] Verify the corrected transparent Ultra Ego cutout locally, rebuild, and push the repair.
 
+# User-Selected Ultra Ego Artwork
+
+- [x] Retrieve the Ultra Ego image from the user-provided link and prepare it for static deployment with dark-background compositing.
+- [x] Replace only the Ultra Ego artwork mapping, verify it locally and in the production build, then push the update.
+
+## Baked-Backdrop Compositing Repair
+
+- [x] Remove the selected image’s dark square backdrop while retaining Vegeta’s exact pose, hair, clothing, violet lightning, and creator mark.
+
 # Blue Kaioken Narrow-Tablet Placement Repair
 
 - [ ] Reproduce the narrow tablet preview width that still shows Goku left of the aura core.
